@@ -192,6 +192,31 @@ position: absolute;
     background-color: lightblue;
 }
 
+#galeria {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+figure {
+    border: 1px black solid;
+}
+figure:hover {
+  border: 1px solid yellow;
+}
+img {
+    width: 300px;
+    height: 250px;
+    object-fit: cover;
+}
+figcaption {
+    font-size: 20px;
+    text-align: center;
+    justify-content: center;
+}
+#black_friday {
+    filter: blur(2px);
+}
+
 footer {
     background-color: var(--footer-bg);
     padding: 20px;
