@@ -12,14 +12,14 @@
     /* Estilos por defecto (Modo Claro) */
 :root {
     /*--bg-color: rgba(208, 208, 245, 0.157);  Tu color claro original */
-    --bg-color: #d4d700ff;
+    --bg-color: #F4F1EA;
     --text-color: #222222;
     --button-bg: #222222;
     --button-text: #ffffff;
-    --header-bg: #eeef20ff;
+    --header-bg: #315B63;
     /*--header-bg: oklch(1 1 1);*/
     /*--footer-bg: rgb(144, 234, 111);*/
-    --footer-bg: #dddf00ff;
+    --footer-bg: #52796F;
 }
 /*
 --jungle-teal: #007f5fff;
